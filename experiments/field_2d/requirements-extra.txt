@@ -1,0 +1,10 @@
+# Install only in a separate experimental environment, not the paper environment.
+movement_primitives==0.9.1
+pytransform3d==3.17.0
+cvxpy==1.7.5
+scs==3.3.1
+clarabel==0.11.1
+scikit-learn==1.7.2
+gmr==2.0.3
+pyLasaDataset==0.2.1
+threadpoolctl==3.7.0

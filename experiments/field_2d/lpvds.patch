@@ -1,0 +1,24 @@
+diff --git a/src/lpvds_class.py b/src/lpvds_class.py
+--- a/src/lpvds_class.py
++++ b/src/lpvds_class.py
+@@ -175,1 +175,1 @@
+-        gamma = self.damm.logProb(x)
++        gamma = self.damm.compute_gamma(x)
+@@ -190,1 +190,1 @@
+-        gamma = self.damm.logProb(x)
++        gamma = self.damm.compute_gamma(x)
+diff --git a/src/damm/src/gmm_class.py b/src/damm/src/gmm_class.py
+--- a/src/damm/src/gmm_class.py
++++ b/src/damm/src/gmm_class.py
+@@ -94,1 +94,1 @@
+-        logProb =  np.array([gaussian_lists[k].logpdf(self.x) for k in range(K)])
++        logProb = np.vstack([np.atleast_1d(gaussian_lists[k].logpdf(self.x)) for k in range(K)])
+@@ -106,1 +106,1 @@
+-        logProb =  np.array([self.gaussian_lists[k].logpdf(x) for k in range(K)])
++        logProb = np.vstack([np.atleast_1d(self.gaussian_lists[k].logpdf(x)) for k in range(K)])
+diff --git a/src/dsopt/dsopt_class.py b/src/dsopt/dsopt_class.py
+--- a/src/dsopt/dsopt_class.py
++++ b/src/dsopt/dsopt_class.py
+@@ -77,1 +77,1 @@
+-        constraints = [P >> 1e-3] # set a margin to avoid computational issue
++        constraints = [P >> 1e-3 * np.eye(self.N)] # set a margin to avoid computational issue

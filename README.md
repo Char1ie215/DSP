@@ -151,6 +151,10 @@ of the original paper training runs.
 
 ## Scope
 
+An optional [planar field diagnostic](experiments/field_2d/README.md) compares
+DSP + CLF, DMP, and patched LPV-DS. It has separate dependencies and is not part
+of the paper's LIBERO benchmark or the default installation.
+
 DSP controllers are in `src/ns_gaussian_ds_policy`; the extracted diffusion
 runtime is in `src/dsp_diffusion`. Supported entry points are `scripts/train.py`
 and `scripts/evaluate.py`.

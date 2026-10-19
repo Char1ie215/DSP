@@ -1,0 +1,19 @@
+{
+    "thirdparty/lpvds/src/lpvds_class.py":  "0ec9530b652582f843c1db20548bc5bb170f8f5842ff37334c1585bd9b5f2503",
+    "thirdparty/lpvds/src/damm/main.py":  "cbd41e4356b9f24f4bfa79e7af0b1ef741d8bdced5a7b794ee6b0c0c9a87e35c",
+    "thirdparty/lpvds/src/damm/dataset/pc-gmm-data/__init__.py":  "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "thirdparty/lpvds/src/damm/src/damm_class.py":  "0580b7c2d18278d484fdb4166f9400dd7b82718f8f5e88dc9b1403a01d9fad13",
+    "thirdparty/lpvds/src/damm/src/gmm_class.py":  "d20f65c2290a2f00ccef2db378281f5530e92ce4b515e1223de348cb0dae59d5",
+    "thirdparty/lpvds/src/damm/src/util/load_tools.py":  "17b0de9a95b517d6ccaae4c711a2b464da6cea973bc2c4379ed11242503874b4",
+    "thirdparty/lpvds/src/damm/src/util/plot_tools.py":  "26021958f32d70a1c634ac8102e8b2a5c3cd274c5ee977790f36c50f8cf2d26c",
+    "thirdparty/lpvds/src/damm/src/util/quat_tools.py":  "2282d26cf7736c57b4158d415ad73b3ca8f5aa87b36b6a7c3cd3113625d5e1b7",
+    "thirdparty/lpvds/src/dsopt/dsopt_class.py":  "fc2cae269195ecd7942efbf47c06e4b5064e1305f348f33b064d34d10d567896",
+    "thirdparty/lpvds/src/util/load_tools.py":  "adf892d7e175dad7917ee995d8d5d4c0aa54fac88ddef2e5e0c5df96ceb66112",
+    "thirdparty/lpvds/src/util/plot_tools.py":  "9bfa00867d581698be98dcfa95f357647e281b4e95b75891434ebf9c58d2a2b0",
+    "data/lasa/raw/DataSet/Sshape.mat":  "0787d897e6c99162bacc9ab4f147c4e612afa5e7d4bfb3e2a883e3b28b099881",
+    "data/lasa/raw/DataSet/CShape.mat":  "c7c58ea6a1f085d0656449abedf84b1f6629b265b6ff2834147c2515557822f6",
+    "data/lasa/raw/DataSet/JShape.mat":  "2fbb9694c763fd3e4fb417e4330f94f30188501c5b8676e4829136ee4f5b1d3b",
+    "data/lasa/raw/DataSet/LShape.mat":  "3aa960ed9241d4651c7e21240d63d616d215d889e08ce780fc7a5b1334474ce9",
+    "data/lasa/raw/DataSet/Sine.mat":  "66d0b7d7d0c40c36414315904d0d8e2d728ea86dbe767a7b92151cf6c1002e1f",
+    "data/lasa/raw/DataSet/WShape.mat":  "5f73b81450b7968d9ea27439c431bceac04c10cf47bafad367c665820ca6da94"
+}
