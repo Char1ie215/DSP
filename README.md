@@ -2,6 +2,8 @@
 
 **Dynamic System Policy: Robust Visuomotor Policies via Gaussian Dynamic Fields**
 
+[🌐 Project Website](https://char1ie215.github.io/DSP_WEB/)
+
 Joint motion/command prediction, candidate selection, geometric support, and
 phase-locked recovery for LIBERO-10. Includes paired RAW/BSP models, action-only
 baselines, and direct/replan/recovery ablations. Real-robot deployment and other
